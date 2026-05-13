@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next"
-import { CinematicPlayer } from "@/components/film/cinematic-player"
+import { FilmViewer } from "@/components/film/film-viewer"
 
 export const metadata: Metadata = {
   title: "PROJECT ETERNA - Lab Tape 04 | Found Footage",
@@ -12,5 +12,5 @@ export const viewport: Viewport = {
 }
 
 export default function FilmPage() {
-  return <CinematicPlayer />
+  return <FilmViewer />
 }
