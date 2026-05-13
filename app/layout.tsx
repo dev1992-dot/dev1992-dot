@@ -7,7 +7,7 @@ const _inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const _cinzel = Cinzel({ subsets: ['latin'], variable: '--font-cinzel' })
 
 export const metadata: Metadata = {
-  title: 'The Reckoning | Lost Island - Official Game Website',
+  title: 'Shores Of The Fallen - Official Game Website',
   description: 'Survive the unknown. Explore a mysterious island filled with danger, ancient ruins, and dark secrets. Available on Windows, Mac, and Linux.',
   generator: 'v0.app',
   icons: {
